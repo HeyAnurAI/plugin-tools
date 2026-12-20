@@ -1,0 +1,18 @@
+{
+  "name": "@anur/plugin-tools",
+  "version": "1.0.0",
+  "description": "Builds, releases and tests an Anur plugin, the same way for every plugin.",
+  "type": "module",
+  "bin": {
+    "anur-plugin": "./bin/anur-plugin.mjs"
+  },
+  "exports": {
+    "./test": {
+      "types": "./test/run.d.ts",
+      "import": "./test/run.mjs"
+    }
+  },
+  "dependencies": {
+    "rolldown": "1.5.0"
+  }
+}
